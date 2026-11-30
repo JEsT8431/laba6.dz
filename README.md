@@ -1,3 +1,4 @@
+<img width="601" height="541" alt="6lab" src="https://github.com/user-attachments/assets/ad69c6cf-9f44-42ba-bf59-cbcdded3e572" />
 # Домашнее задание к работе 6.
 ## Описание
 
@@ -17,7 +18,7 @@
 5. **Конец.**
 ### Блок - схема
 
-[6laba.drawio](https://github.com/user-attachments/files/35643101/6laba.drawio)
+<img width="601" height="541" alt="6lab" src="https://github.com/user-attachments/assets/ad69c6cf-9f44-42ba-bf59-cbcdded3e572" />
 
 ## 2. Реализация программы
  ```c
