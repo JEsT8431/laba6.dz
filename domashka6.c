@@ -4,13 +4,13 @@
 int main() {
     setlocale(LC_ALL, "RUS");
     float x, y;
-    printf("Введите x и y: ");
+    printf("Р’РІРµРґРёС‚Рµ x ГЁ y: ");
     scanf("%f %f", &x, &y);
 
     if (y <= x + 5 && x * x + y * y >= 3 && x <= 0 && y >= 0)
-        printf("Лежит\n");
+        printf("Р›РµР¶РёС‚\n");
     else
-        printf("Не лежит\n");
+        printf("РќРµ Р»РµР¶РёС‚\n");
 
     return 2;
 }
